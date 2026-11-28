@@ -24,25 +24,25 @@ export const SERVICES = [
     items: ["Custom dashboards", "Workflow automation", "Database-driven applications", "Business software", "Third-party integrations"] },
 ];
 
-export const CAPABILITIES = ["Student Management", "Fee Management", "Attendance Management", "Teacher Management", "Batch Management", "Assessment Automation", "MCQ Checking", "Topic-wise Performance Analytics", "Individual Student Reports", "Administrative Dashboards"];
+export const CAPABILITIES = ["Student records", "Fee records", "Attendance tracking", "Teacher and batch records", "MCQ test checking", "Exam result summaries", "Student progress reports", "Class timetables", "Admission records", "Simple admin summaries"];
 
 export const STAGES = [
-  { k: "DIGITIZE", t: "Replace paper registers and scattered spreadsheets with organized digital records." },
-  { k: "AUTOMATE", t: "Reduce repetitive administrative and examination-related work through structured automation." },
-  { k: "DELIVER INSIGHTS", t: "Turn examination and operational data into useful reports that help institutions make better decisions." },
+  { k: "Organize Records", t: "Keep student, attendance and fee details together instead of searching through paper registers." },
+  { k: "Save Time", t: "Spend less time repeating admin tasks and checking multiple-choice tests by hand." },
+  { k: "Improve Academic Visibility", t: "Use clear exam summaries to see how students are doing and where they may need help." },
 ];
 
 export const WHY = [
-  ["Built Around Educational Institutions", "We design for how academies actually run, from admissions to exam day."],
+  ["Built Around Education Teams", "We design for how academies actually run, from admissions to exam day."],
   ["Affordable and Accessible Technology", "Practical tools that smaller academies can realistically adopt."],
   ["Practical Automation", "We automate the repetitive work first, where time is lost every week."],
-  ["Simple and User-Friendly Systems", "Interfaces that administrators and teachers can learn quickly."],
-  ["Data-Driven Academic Insights", "Results and records turned into reports people can act on."],
-  ["Scalable Software Architecture", "Foundations that can grow as an institution grows."],
-  ["Long-Term Technology Partnership", "We aim to be a partner after launch, not just a vendor."],
+  ["Easy-to-Learn Tools", "Straightforward screens that administrators and teachers can learn quickly."],
+  ["Clearer Student Results", "Turn exam marks into reports that teachers and academy owners can use."],
+  ["Room to Grow", "Start with what the institution needs and add more as it grows."],
+  ["Support as You Grow", "We aim to be a long-term partner, not just a software provider."],
 ];
 
-export const INDUSTRIES = ["Private Academies", "MDCAT Preparation Institutes", "ECAT Preparation Centres", "Entry Test Preparation Academies", "Tuition and Coaching Centres", "Matriculation and Intermediate Academies", "Specialized Examination Preparation Institutes"];
+export const INDUSTRIES = ["Private Academies", "Coaching and Tuition Centres", "MDCAT and ECAT Preparation Institutes", "Entry Test Preparation Academies", "Matriculation and Intermediate Academies", "Academies in Smaller Cities and Rural Sindh"];
 export const VALUES = ["Accessibility", "Affordability", "Innovation", "Simplicity", "Reliability", "Impact"];
 
 export const TEAM = [

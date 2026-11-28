@@ -5,7 +5,19 @@
   --font-heading: var(--font-sora), system-ui, sans-serif;
   --font-body: var(--font-manrope), system-ui, sans-serif;
 }
-html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+:root { --header-height: 4rem; }
+html { position: relative; scroll-behavior: smooth; }
+section[id] { scroll-margin-top: calc(var(--header-height) + 1rem); }
+.site-container { width: min(calc(100% - 2.5rem), 78rem); margin-inline: auto; }
+.content-section { padding-block: clamp(3.75rem, 6vw, 5.75rem); }
+.type-hero { font-size: clamp(2.125rem, 8vw, 2.75rem); line-height: 1.1; }
+.type-section { font-size: clamp(1.75rem, 3vw, 2.875rem); line-height: 1.16; }
+.type-body { font-size: clamp(1rem, 1.125vw, 1.125rem); }
+.type-step { font-size: clamp(1.25rem, 1.8vw, 1.5rem); line-height: 1.2; }
+@media (min-width: 640px) {
+  .site-container { width: min(calc(100% - 4rem), 78rem); }
+  .type-hero { font-size: clamp(3.25rem, 4.6vw, 4rem); }
+}
 body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); overflow-x: hidden; }
 h1, h2, h3 { font-family: var(--font-heading); letter-spacing: -0.02em; line-height: 1.1; }
 :focus-visible { outline: 3px solid var(--color-amber); outline-offset: 3px; }

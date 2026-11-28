@@ -7,7 +7,7 @@ import { CONTACT } from "@/lib/content";
 import { contactSchema, SERVICES, type ContactInput } from "@/lib/validations";
 import SectionHeading from "@/components/ui/SectionHeading";
 
-const field = "mt-1.5 w-full rounded-lg border border-white/30 bg-white/10 px-3.5 py-3 text-base text-white placeholder:text-white/50 focus:border-aqua";
+const field = "mt-1.5 w-full rounded-md border border-white/30 bg-white/10 px-3.5 py-3 text-base text-white placeholder:text-white/50 focus:border-aqua";
 type Status = { kind: "idle" } | { kind: "ok" } | { kind: "err"; msg: string };
 
 export default function Contact() {
@@ -26,7 +26,7 @@ export default function Contact() {
   const err = (m?: string, id?: string) => m && <p id={id} role="alert" className="mt-1 text-sm text-[#ffd27a]">{m}</p>;
 
   return (
-    <section id="contact" className="bg-navy py-20 text-white lg:py-28"><div className="mx-auto grid max-w-6xl gap-12 px-5 lg:grid-cols-2">
+    <section id="contact" className="content-section bg-navy text-white"><div className="site-container grid gap-9 lg:grid-cols-[minmax(0,0.9fr)_minmax(25rem,1.1fr)] lg:gap-16">
       <div>
         <SectionHeading dark eyebrow="Book a consultation" title="Let's Digitize Your Institution.">Tell us about your institution and discover how ILMORA Labs can help modernize your operations.</SectionHeading>
         <ul className="mt-8">

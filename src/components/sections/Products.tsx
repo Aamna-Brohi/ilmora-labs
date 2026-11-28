@@ -6,16 +6,16 @@ import DashboardPreview from "@/components/ui/DashboardPreview";
 
 export default function Products() {
   return (
-    <section id="products" className="bg-navy py-20 text-white lg:py-28"><div className="mx-auto grid max-w-6xl items-center gap-12 px-5 lg:grid-cols-2">
+    <section id="products" className="content-section bg-navy text-white"><div className="site-container grid min-w-0 grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(25rem,1.05fr)] lg:gap-14">
       <AnimatedReveal>
-        <SectionHeading dark eyebrow="Our flagship product" title="Academy Management & Academic Intelligence Platform">A centralized platform designed to help academies manage their students, administrative operations, examinations and academic performance.</SectionHeading>
-        <ul className="mt-8 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
+        <SectionHeading dark eyebrow="Planned academy management platform" title="A clearer view of everyday academy work.">Our planned Flagship Academy Management &amp; Academic Intelligence Platform is designed to help academy teams organize student details, attendance, fee records, classes, teachers and exam results.</SectionHeading>
+        <ul className="mt-7 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
           {CAPABILITIES.map((c) => <li key={c} className="flex items-center gap-2.5 border-b border-white/15 pb-2 text-[15px]"><span className="size-1.5 rounded-full bg-amber" aria-hidden />{c}</li>)}
         </ul>
-        <p className="mt-6 text-sm text-[#8fb8c9]">The preview shows an illustrative interface with sample data. It is a product concept, not a live commercial deployment.</p>
+        <p className="mt-5 text-sm leading-relaxed text-[#b8d2dc]">The preview uses illustrative sample data. The platform is a concept, not a live commercial product.</p>
         <Button href="#services" className="mt-6">Explore Our Solutions</Button>
       </AnimatedReveal>
-      <AnimatedReveal delay={0.15}><DashboardPreview /></AnimatedReveal>
+      <AnimatedReveal delay={0.05} y={8} className="min-w-0"><DashboardPreview className="min-w-0" /></AnimatedReveal>
     </div></section>
   );
 }
